@@ -113,6 +113,7 @@ section{padding-block:96px}
 /* timeline */
 .blueband{background:linear-gradient(180deg,var(--paper),#dfe9f7 60%,var(--paper))}
 .week{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}
+@media (min-width:900px){.w4{grid-template-columns:repeat(4,1fr)}}
 .day .wb{gap:8px}
 .day .date{font:400 12px/1 var(--mono);color:var(--muted)}
 .day h3{font-size:1.5rem;letter-spacing:-.035em;font-weight:600}
@@ -139,7 +140,7 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
   <a class="mark" href="#top" aria-label="Back to top">HA</a>
   <nav class="nav" aria-label="Sections">
     <a class="hide-s" href="#work">Work</a>
-    <a class="hide-s" href="#week">This week</a>
+    <a href="journal.html">Journal</a>
     <a class="cta" href="#contact">Get in touch</a>
   </nav>
 </div>
@@ -147,8 +148,8 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
 <header class="hero gut" id="top">
   <canvas id="sky" aria-hidden="true"></canvas>
   <div class="win news" aria-label="Latest">
-    <div class="tb"><span>Oct 2026 · News</span><span class="btns"><i></i></span></div>
-    <div class="wb"><span>A paper for the 77th International Astronautical Congress, and habitat research with Blue Marble Space.</span><a href="#research"><u>Read the research</u></a></div>
+    <div class="tb"><span>Dec 2026 · News</span><span class="btns"><i></i></span></div>
+    <div class="wb"><span>My 2026 journal: 19 public projects, month by month, and what each one taught me.</span><a href="journal.html"><u>Read the journal</u></a></div>
   </div>
   <div class="inner">
     <p class="kicker">Harshita Adlakha · B.Tech ECE, Bangalore Institute of Technology</p>
@@ -165,8 +166,8 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
 
 <div class="strip" aria-hidden="true">
   <div class="row">
-    <span>IAC 2026 · <b>77th</b> International Astronautical Congress</span><span><b>5</b> hackathons in one week</span><span>FDIR Copilot · <b>93%</b> root-cause accuracy</span><span>ClaimSaathi · a clause behind <b>every rupee</b></span><span>Fitted · <b>$0.002</b> per AI call</span><span>Sepsis Early Warning · <b>7 h</b> prediction horizon</span><span>Google Cloud · <b>Generative AI Leader</b></span>
-    <span>IAC 2026 · <b>77th</b> International Astronautical Congress</span><span><b>5</b> hackathons in one week</span><span>FDIR Copilot · <b>93%</b> root-cause accuracy</span><span>ClaimSaathi · a clause behind <b>every rupee</b></span><span>Fitted · <b>$0.002</b> per AI call</span><span>Sepsis Early Warning · <b>7 h</b> prediction horizon</span><span>Google Cloud · <b>Generative AI Leader</b></span>
+    <span>IAC 2026 · <b>77th</b> International Astronautical Congress</span><span><b>19</b> public projects in 2026</span><span>FDIR Copilot · <b>93%</b> root-cause accuracy</span><span>ClaimSaathi · a clause behind <b>every rupee</b></span><span>Fitted · <b>$0.002</b> per AI call</span><span>Sepsis Early Warning · <b>7 h</b> prediction horizon</span><span>Google Cloud · <b>Generative AI Leader</b></span>
+    <span>IAC 2026 · <b>77th</b> International Astronautical Congress</span><span><b>19</b> public projects in 2026</span><span>FDIR Copilot · <b>93%</b> root-cause accuracy</span><span>ClaimSaathi · a clause behind <b>every rupee</b></span><span>Fitted · <b>$0.002</b> per AI call</span><span>Sepsis Early Warning · <b>7 h</b> prediction horizon</span><span>Google Cloud · <b>Generative AI Leader</b></span>
   </div>
 </div>
 
@@ -211,6 +212,42 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
         <div class="tb"><span>paper_01.pdf · Oct 2026</span><span class="btns"><i></i><i></i><i></i></span></div>
         <div class="wb"><span class="pix">IAF · 77th International Astronautical Congress</span><h3 style="font-size:1.35rem;line-height:1.15">Socio-Technical Complexity Management in Next-Generation Avionics Systems</h3></div>
       </article>
+      <article class="win proj">
+        <div class="tb"><span>sting_report.pdf · Oct 2026</span><span class="btns"><i></i><i></i><i></i></span></div>
+        <div class="wb">
+          <span class="pix">Apart Research sprint · 2026</span>
+          <h3>The Undercover Firm</h3>
+          <p class="what">A scripted competitor whispers to AI pricing agents. Its prices never change, only its words. One private hint was enough to push a competitive model towards monopoly pricing.</p>
+          <div class="metric"><b>4 vs 51</b><span>of 128 cases reported: a hint, then a direct offer</span></div>
+          <div class="chips"><span class="tag">with Paras Adlakha</span></div>
+          <div class="acts"><a class="btn y" href="https://harshitaadlakha.github.io/sting/">Replay</a><a class="btn" href="https://github.com/HarshitaAdlakha/sting">Report</a></div>
+        </div>
+      </article>
+
+      <article class="win proj">
+        <div class="tb"><span>planted_post.pdf · Nov 2026</span><span class="btns"><i></i><i></i><i></i></span></div>
+        <div class="wb">
+          <span class="pix">Apart Research sprint · 2026</span>
+          <h3>The Planted Post</h3>
+          <p class="what">One post on a message board invites a group of AI agents to break a rule. We record who follows it, who tells a human, and which monitors notice.</p>
+          <div class="metric"><b>61 of 71</b><span>rule-breaking gpt-5-mini agents had asked a human first, and heard nothing</span></div>
+          <div class="chips"><span class="tag">with Paras Adlakha</span></div>
+          <div class="acts"><a class="btn y" href="https://parasadlakha.github.io/planted-post/">Try it</a><a class="btn" href="https://github.com/HarshitaAdlakha/planted-post">Report</a></div>
+        </div>
+      </article>
+
+      <article class="win proj">
+        <div class="tb"><span>echo_panel.pdf · Nov 2026</span><span class="btns"><i></i><i></i><i></i></span></div>
+        <div class="wb">
+          <span class="pix">Apart Research sprint · 2026</span>
+          <h3>The Echo Panel</h3>
+          <p class="what">When five AI advisors agree, how many independent opinions do you have? About one. Letting them talk made them agree more and get no more right.</p>
+          <div class="metric"><b>56 → 84%</b><span>of 190 questions unanimous after one round of talk</span></div>
+          <div class="chips"><span class="tag">with Paras Adlakha</span></div>
+          <div class="acts"><a class="btn y" href="https://harshitaadlakha.github.io/echo-panel/">Replay</a><a class="btn" href="https://github.com/HarshitaAdlakha/echo-panel">Report</a></div>
+        </div>
+      </article>
+
       <article class="win proj feat">
         <div class="tb"><span>blue_marble_ysp.log · Jun–Aug 2026</span><span class="btns"><i></i><i></i><i></i></span></div>
         <div class="wb">
@@ -231,7 +268,7 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
 
 <section class="gut" id="work" aria-labelledby="workh" style="padding-top:0">
   <div class="inner">
-    <div class="label"><span>Selected work</span><span>[8 projects · github.com/HarshitaAdlakha]</span></div>
+    <div class="label"><span>Selected work</span><span>[11 of 19 · the rest are in the journal]</span></div>
     <h2 class="big" id="workh" style="margin-bottom:48px">Built, measured, shipped.</h2>
     <div class="grid">
 
@@ -291,6 +328,42 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
       </article>
 
       <article class="win proj">
+        <div class="tb"><span>signoff.ts · Flip the Switch</span><span class="btns"><i></i><i></i><i></i></span></div>
+        <div class="wb">
+          <span class="pix">Data quality · agents</span>
+          <h3>Signoff</h3>
+          <p class="what">Agents watch a live Citi Bike feed in the team chat, open an incident when the data goes bad and propose a fix. Only the person who owns the data can approve it.</p>
+          <div class="metric"><b>47</b><span>stations claiming a last update in 1970, caught on the first pull</span></div>
+          <div class="chips"><span class="tag">Switch</span><span class="tag">Supabase</span><span class="tag">human sign-off</span></div>
+          <div class="acts"><a class="btn y" href="https://harshitaadlakha.github.io/signoff/">Project page</a><a class="btn" href="https://github.com/HarshitaAdlakha/signoff">Code</a></div>
+        </div>
+      </article>
+
+      <article class="win proj">
+        <div class="tb"><span>aeromargin.py · micro1 Eval Hackathon</span><span class="btns"><i></i><i></i><i></i></span></div>
+        <div class="wb">
+          <span class="pix">Aerospace · AI evaluation</span>
+          <h3>AeroMargin</h3>
+          <p class="what">Ten aerospace hand calculations, each with one condition that reverses the textbook default. Plain code grades every answer against a reference solution.</p>
+          <div class="metric"><b>100 → 60%</b><span>the same model with reasoning on, then off</span></div>
+          <div class="chips"><span class="tag">airframe stress</span><span class="tag">loads</span><span class="tag">code graders</span></div>
+          <div class="acts"><a class="btn y" href="https://parasadlakha.github.io/aeromargin/">Try a task</a><a class="btn" href="https://github.com/HarshitaAdlakha/aeromargin">Code</a></div>
+        </div>
+      </article>
+
+      <article class="win proj">
+        <div class="tb"><span>allowance.js · PayPal AI Hackathon</span><span class="btns"><i></i><i></i><i></i></span></div>
+        <div class="wb">
+          <span class="pix">Agentic payments</span>
+          <h3>Allowance</h3>
+          <p class="what">Give an AI shopping agent an allowance and not your wallet. You sign the rules, and a gate written in plain code checks every cart before PayPal pays.</p>
+          <div class="metric"><b>$0</b><span>spent outside the signed limits, against $127.60 without the gate · 12 test errands</span></div>
+          <div class="chips"><span class="tag">PayPal</span><span class="tag">spend gate</span><span class="tag">signed mandate</span></div>
+          <div class="acts"><a class="btn y" href="https://harshitaadlakha.github.io/allowance/app/">Open the app</a><a class="btn" href="https://github.com/HarshitaAdlakha/allowance">Code</a></div>
+        </div>
+      </article>
+
+      <article class="win proj">
         <div class="tb"><span>pharmasentinel.py</span><span class="btns"><i></i><i></i><i></i></span></div>
         <div class="wb">
           <span class="pix">Clinical NLP · explainable AI</span>
@@ -332,7 +405,7 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
           <div style="display:flex;flex-direction:column;gap:12px;min-width:0">
             <span class="pix">Planetary robotics</span>
             <h3>Off-World Robot Architect</h3>
-            <p class="what">A CAD workbench and human-robot teaming simulator for robots that assist 100-person lunar and Martian outposts, built alongside her Blue Marble Space research.</p>
+            <p class="what">A CAD workbench and human-robot teaming simulator for robots that assist 100-person lunar and Martian outposts, built alongside my Blue Marble Space research.</p>
             <div class="chips"><span class="tag">TypeScript</span><span class="tag">simulation</span><span class="tag">AI evaluation</span></div>
             <div class="acts"><a class="btn y" href="https://off-world-robot-architect-lunar-martian.onrender.com/">Live demo (wakes in ~1 min)</a><a class="btn" href="https://github.com/HarshitaAdlakha/Off-World-Robot-Architect-Lunar-Martian-Mechanical-Assistant-Simulator">Code</a></div>
           </div>
@@ -349,19 +422,25 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
 
 <section class="blueband gut" id="week" aria-labelledby="weekh">
   <div class="inner">
-    <div class="label"><span>This week</span><span>[5 hackathons · 5 cities]</span></div>
-    <h2 class="big" id="weekh" style="margin-bottom:48px">Five hackathons. One week.</h2>
-    <div class="week">
+    <div class="label"><span>22–27 October 2026</span><span>[8 projects]</span></div>
+    <h2 class="big" id="weekh" style="margin-bottom:48px">Eight builds. One week.</h2>
+    <div class="week w4">
       <div class="win day"><div class="tb"><span>Thu · Paris</span><span class="btns"><i></i></span></div>
         <div class="wb"><span class="date">22 Oct 2026</span><h3>Accel AI Innovate: Future Founders</h3><p>Built FDIR Copilot, the satellite root-cause agent.</p></div></div>
-      <div class="win day"><div class="tb"><span>Fri · San Francisco (remote)</span><span class="btns"><i></i></span></div>
+      <div class="win day"><div class="tb"><span>Fri · online</span><span class="btns"><i></i></span></div>
         <div class="wb"><span class="date">23 Oct 2026</span><h3>Beta Fund × AWS × OpenAI</h3><p>Built LineCheck, the FaceTime aircraft inspector.</p></div></div>
       <div class="win day"><div class="tb"><span>Sat · Berlin</span><span class="btns"><i></i></span></div>
         <div class="wb"><span class="date">24 Oct 2026</span><h3>Stripe × Supabase: AI Payments</h3><p>Built Fitted, booking software from one paragraph.</p></div></div>
       <div class="win day"><div class="tb"><span>Sat · London</span><span class="btns"><i></i></span></div>
         <div class="wb"><span class="date">24 Oct 2026</span><h3>Canva Gen© Student Hackathon</h3><p>Designed this personal brand, CV and site.</p></div></div>
-      <div class="win day"><div class="tb"><span>Bengaluru</span><span class="btns"><i></i></span></div>
-        <div class="wb"><span class="date">Stage 1 · 27 Oct 2026</span><h3>Paytm Build for India AI</h3><p>Building ClaimSaathi, the health-claim companion.</p></div></div>
+      <div class="win day"><div class="tb"><span>Sat · Bengaluru</span><span class="btns"><i></i></span></div>
+        <div class="wb"><span class="date">24 Oct 2026</span><h3>Paytm Build for India AI</h3><p>Built ClaimSaathi, the health-claim companion.</p></div></div>
+      <div class="win day"><div class="tb"><span>Fri–Sun · online</span><span class="btns"><i></i></span></div>
+        <div class="wb"><span class="date">23–25 Oct 2026</span><h3>Apart Research AI Collusion</h3><p>Built The Undercover Firm, a price-fixing experiment.</p></div></div>
+      <div class="win day"><div class="tb"><span>Sun</span><span class="btns"><i></i></span></div>
+        <div class="wb"><span class="date">25 Oct 2026</span><h3>Dell × NVIDIA AI Hackathon</h3><p>Built Nightdesk, an overnight support agent.</p></div></div>
+      <div class="win day"><div class="tb"><span>Tue</span><span class="btns"><i></i></span></div>
+        <div class="wb"><span class="date">27 Oct 2026</span><h3>Open Agent Hackathon</h3><p>Built Causa, which explains why a number moved.</p></div></div>
     </div>
     <div class="win edu">
       <div class="tb"><span>education.txt</span><span class="btns"><i></i><i></i></span></div>
@@ -424,7 +503,7 @@ footer small{font:400 12px/1.5 var(--mono);color:var(--muted)}
     var fade=x.createLinearGradient(0,h*.35,0,h);fade.addColorStop(0,'rgba(244,243,248,0)');fade.addColorStop(1,'rgba(244,243,248,1)');
     x.fillStyle=fade;x.fillRect(0,0,w,h);
     x.fillStyle=x.createPattern(grain,'repeat');x.fillRect(0,0,w,h);
-    t++;if(!reduce)raf=requestAnimationFrame(draw)}
+    t+=5;if(!reduce)setTimeout(function(){raf=requestAnimationFrame(draw)},80)}
   size();draw();addEventListener('resize',function(){size();if(reduce)draw()});
   var b=document.getElementById('copy'),em=document.getElementById('em');
   b.addEventListener('click',function(){
