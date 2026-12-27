@@ -10,7 +10,7 @@ Built by **Harshita Adlakha** for the **Canva Gen© Student Hackathon London**, 
 
 ![The live portfolio: "Making AI safe enough to fly."](docs/images/site-desktop.png)
 
-*The portfolio at harshitaadlakha.github.io: the hero, the four-step pipeline every project follows, and the research section with three papers.*
+*The portfolio at harshitaadlakha.github.io: the hero, the four-step pipeline every project follows, and the research section.*
 
 **Contents:** [The hackathon](#the-hackathon) · [The problem](#the-problem) · [What I built](#what-i-built) · [The idea: three reading depths](#the-idea-three-reading-depths) · [Design system](#design-system) · [How it was built](#how-it-was-built) · [Repository layout](#repository-layout) · [What I learned](#what-i-learned) · [Next steps](#next-steps) · [About me](#about-me) · [Thanks](#thanks) · [References](#references)
 
@@ -62,7 +62,7 @@ A monogram drawn as a feedback loop with a polarity sign, five colours, three ty
 <img src="docs/images/cv.png" alt="One-page visual CV" width="420">
 
 - **Header band:** name, *Making AI safe enough to fly*, a one-line research summary and every contact. Plain, large and scannable.
-- **Left column:** education (GPA 7.9), all three publications, certifications and skills.
+- **Left column:** education (GPA 7.9), publications, certifications and skills.
 - **Right column:** Blue Marble Space research, five project entries (FDIR Copilot, LineCheck, ClaimSaathi, Fitted, and her clinical ML work, each with venue, tools and one result) and programs.
 - **Pipeline strip:** the four steps every project follows, styled like the portfolio's windows.
 - **Footer:** a working QR code to the live portfolio, drawn as a Canva shape so it stays editable.
@@ -73,9 +73,9 @@ A monogram drawn as a feedback loop with a polarity sign, five colours, three ty
 
 [harshitaadlakha.github.io](https://harshitaadlakha.github.io/), hosted on GitHub Pages:
 
-- **Hero:** "Making AI safe enough to fly." over an animated grain gradient, with a news window announcing the papers.
+- **Hero:** "Making AI safe enough to fly." over an animated grain gradient, with a news window carrying the latest update.
 - **How I work:** a node canvas of four connected steps (sense → model → verify → a human signs) that every project follows.
-- **Research:** the three papers and the Blue Marble Space Young Scientist Program role, each as a desktop window.
+- **Research:** the International Astronautical Congress paper and the Blue Marble Space Young Scientist Program role, each as a desktop window.
 - **Projects:** eight projects from GitHub, each with one headline number and links to live demos and code.
 - **This week:** five hackathons in one week (Paris, San Francisco, Berlin, London, Bengaluru), plus education, certifications and programs.
 - **Contact:** email, LinkedIn and GitHub.
@@ -173,7 +173,7 @@ The portfolio is one self-contained HTML file. To run it locally, open `site/ind
 
 ## Next steps
 
-- Add paper links when the AIAA SciTech 2027 proceedings are published
+- Add papers once they are published and every co-author agrees
 - Resize the brand board into a LinkedIn banner
 - Add a short case-study page for each project
 
