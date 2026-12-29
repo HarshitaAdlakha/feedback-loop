@@ -75,7 +75,7 @@ A monogram drawn as a feedback loop with a polarity sign, five colours, three ty
 
 - **Hero:** "Making AI safe enough to fly." over an animated grain gradient, with a news window carrying the latest update.
 - **How I work:** a node canvas of four connected steps (sense → model → verify → a human signs) that every project follows.
-- **Research:** the International Astronautical Congress paper and the Blue Marble Space Young Scientist Program role, each as a desktop window.
+- **Research:** the International Astronautical Congress paper (selected, later withdrawn), three Apart Research reports and the Blue Marble Space Young Scientist Program role, each as a desktop window.
 - **Projects:** eight projects from GitHub, each with one headline number and links to live demos and code.
 - **This week:** five hackathons in one week (Paris, San Francisco, Berlin, London, Bengaluru), plus education, certifications and programs.
 - **Contact:** email, LinkedIn and GitHub.
